@@ -6,8 +6,8 @@ keep_vars = true
 workers_dev = true
 
 [vars]
-DOMAINS = ["cobaltmeadow41.ccwu.cc"]
-DEFAULT_DOMAINS = ["cobaltmeadow41.ccwu.cc"]
+DOMAINS = ["rjpst.com", "cobaltmeadow41.ccwu.cc"]
+DEFAULT_DOMAINS = ["rjpst.com", "cobaltmeadow41.ccwu.cc"]
 PREFIX = "tmp"
 ENABLE_USER_CREATE_EMAIL = true
 ENABLE_USER_DELETE_EMAIL = true
