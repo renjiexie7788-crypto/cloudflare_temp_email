@@ -1,0 +1,29 @@
+name = "cloudflare-temp-email"
+main = "src/worker.ts"
+compatibility_date = "2025-04-01"
+compatibility_flags = ["nodejs_compat"]
+keep_vars = true
+workers_dev = true
+
+[vars]
+DOMAINS = ["cobaltmeadow41.ccwu.cc"]
+DEFAULT_DOMAINS = ["cobaltmeadow41.ccwu.cc"]
+PREFIX = "tmp"
+ENABLE_USER_CREATE_EMAIL = true
+ENABLE_USER_DELETE_EMAIL = true
+ENABLE_AUTO_REPLY = false
+
+[[d1_databases]]
+binding = "DB"
+database_name = "temp_email_db"
+database_id = "25e21e4a-5b79-470a-a665-11e0980b1dec"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "4eedd295acaf4e9eb356e1cbbacac052"
+
+[observability]
+enabled = true
+
+[triggers]
+crons = ["0 0 * * *"]
